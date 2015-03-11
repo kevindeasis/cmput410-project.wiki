@@ -3,7 +3,7 @@ Stores custom data related to users.
 
 | Column | Data Type | Purpose |
 | :----- | :-------- | :------ |
-| User | user object | links back to Django users |
+| User | user object | links to Django users |
 | github_username | char | used for github integration (not implemented) |
 | picture | image | profile image for the user |
 | approved | boolean | check if user has been approved by an admin |
@@ -28,7 +28,7 @@ Stores post data.
 | Column | Data Type | Purpose |
 | :----- | :-------- | :------ |
 | post_id | unique ID | post ID number |
-| post_author | author foreign key | author of the post |
+| post_author | author foreign key | links to author of the post |
 | post_title | char | title of the post |
 | post_text | char | post contents |
 | visiblity | char | post visiblity settings: PRIVATE, PUBLIC, FRIENDS, FOAF |
