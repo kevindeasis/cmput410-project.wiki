@@ -9,7 +9,7 @@ Stores custom data related to users.
 | approved | boolean | check if user has been approved by an admin |
 
 ###Follows: 
-Stores information regarding followers/friends. If a two users follow each other they are considered friends. 
+Stores information regarding followers.
 
 | Column | Data Type | Purpose |
 | :----- | :-------- | :------ |
