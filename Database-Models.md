@@ -1,4 +1,5 @@
-###Author: Stores custom data related to users
+###Author: 
+Stores custom data related to users
 
 | Column | Data Type | Purpose |
 | :----- | :-------- | :------ |
