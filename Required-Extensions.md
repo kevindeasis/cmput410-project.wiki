@@ -1,3 +1,5 @@
+Required extensions to run the application beyond Django and Python 2.7:
+
 ###django-extensions
 pip install django-extensions
 
