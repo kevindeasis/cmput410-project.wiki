@@ -1,10 +1,14 @@
 ###django-extensions
-pip install django-extensions
+//pip install django-extensions
 
 ###django-nose
+//pip install django-nose
 
 ###coverage
+//pip install coverage
 
 ###factory_boy
+//pip install factory_boy
 
 ###djangorestframework
+//pip install djangorestframework
