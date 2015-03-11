@@ -1,5 +1,3 @@
-##Wiki Links:
-
 ##Testing:
 
 python manage.py test
