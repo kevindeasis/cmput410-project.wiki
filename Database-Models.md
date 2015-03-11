@@ -1,8 +1,29 @@
 ###Author: 
-Stores custom data related to users
+Stores custom data related to users.
 
 | Column | Data Type | Purpose |
 | :----- | :-------- | :------ |
 | User | user object | links back to Django users |
 | github_username | char | used for github integration (not implemented) |
-| approved | boolean | used to check if user has been approved by an admin |
+| picture | image | profile image for the user |
+| approved | boolean | check if user has been approved by an admin |
+
+###Follows: 
+Stores information regarding followers/friends. If a two users follow each other they are considered friends. 
+
+| Column | Data Type | Purpose |
+| :----- | :-------- | :------ |
+| Followed | user foreign key | user being followed |
+| Follower | user foreign key | user doing the following |
+
+###Posts: 
+Stores post data. 
+
+| Column | Data Type | Purpose |
+| :----- | :-------- | :------ |
+| post_id | unique ID | post ID number |
+| post_author | author foreign key | author of the post |
+| post_title | char | title of the post |
+| post_text | char | post contents |
+| visiblity | char | post visiblity settings: PRIVATE, PUBLIC, FRIENDS, FOAF |
+| image | image | image uploaded with the post |
