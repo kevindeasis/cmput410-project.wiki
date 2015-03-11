@@ -1,7 +1,3 @@
-------
-# cmput410-project
-------
-
 ##Wiki Links:
 
 ##Testing:
