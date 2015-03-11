@@ -16,6 +16,12 @@ Stores information regarding followers.
 | Followed | user foreign key | user being followed |
 | Follower | user foreign key | user doing the following |
 
+###Friends: 
+Stores information regarding friends.
+
+| Column | Data Type | Purpose |
+| :----- | :-------- | :------ |
+
 ###Posts: 
 Stores post data. 
 
