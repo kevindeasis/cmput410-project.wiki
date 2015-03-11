@@ -21,6 +21,9 @@ Stores information regarding friends.
 
 | Column | Data Type | Purpose |
 | :----- | :-------- | :------ |
+| initiator | user foreign key | sender of friend request |
+| receiver | user foreign key | recipient of friend request |
+| approvedrequest | boolean | has the friend request been accepted |
 
 ###Posts: 
 Stores post data. 
