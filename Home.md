@@ -19,6 +19,8 @@ coverage
 factory_boy
 
 djangorestframework
+#MockUp
+[MockUp](https://github.com/diego04/cmput410-project/blob/master/Documents/mockUp.png)
 
 ##VM
 http://cs410.cs.ualberta.ca:41071
