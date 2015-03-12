@@ -19,8 +19,6 @@ coverage
 factory_boy
 
 djangorestframework
-#MockUp
-[MockUp](https://github.com/diego04/cmput410-project/blob/master/Documents/mockUp.png)
 
 ##VM
 http://cs410.cs.ualberta.ca:41071
@@ -37,19 +35,39 @@ https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/p
 ##Chat Room
 https://gitter.im/diego04/cmput410-project.
 
-##Rest Interface
-http://cs410.cs.ualberta.ca:41071/rest
+##API Rest Interface (You can open this in a webpage as well)
+https://github.com/diego04/cmput410-project/tree/master/Documents
+
+#Quick Demo
+
+http://cs410.cs.ualberta.ca:41071/service
+
+http://cs410.cs.ualberta.ca:41071/service/author
+
+http://cs410.cs.ualberta.ca:41071/service/author/userid
+
+http://cs410.cs.ualberta.ca:41071/service/post
+
+http://cs410.cs.ualberta.ca:41071/service/post/postid
+
+http://cs410.cs.ualberta.ca:41071/service/friends/
+
+http://cs410.cs.ualberta.ca:41071/service/friends/friendid
+
+
+##Design
+https://github.com/diego04/cmput410-project/wiki/UI-Mockup
 
 ------
 #Members:
 ------
 
 ##deasis		(Kevin De Asis)
-Contributions: Testing, Documentation, Models, User Interface, Modules, Planning
+Contributions: Testing, Documentation, Models, User Interface, Modules, Planning, API, Views
 
 Files Modified: admin.py, forms.py, tests.py, urls.py, bootstrap, views.py, html files
 
-Weekly Contribution (Hours): 3+ 5 + 12 + 16 + 16 = 52
+Weekly Contribution (Hours): 3+ 5 + 12 + 16 + 36 = 72
 
 ##xuefeng1	(Audrey Li)
 Contributions: Post, Friend, populate database
@@ -59,27 +77,27 @@ Files Modified: files about post, friend and database as well as urls
 Weekly Contribution (Hours): 24
 
 ##dylan3		(Dylan Cassidy)
-Contributions
+Contributions: Testing
 
-Files Modified:
+Files Modified: tests.py
 
-Weekly Contribution (Hours):
+Weekly Contribution (Hours): 8
 
 
 ##gmeyer1 	(Glenn Meyer)
-Contributions: User administration, authentication, database design, API documentation
+Contributions: User administration, authentication, database design, documentation
 
 Files Modified: admin.py, models.py, views.py
 
-Weekly Contribution (Hours): 20
+Weekly Contribution (Hours): 22
 
 
 ##cye2 		(Chongyang Ye)
-Contributions
+Contributions Most of Post part, register, user may view post with different visibility
 
-Files Modified:
+Files Modified: register,home,login,post,display.html models/views/urls.py
 
-Weekly Contribution (Hours):
+Weekly Contribution (Hours): 30+
 
 
 ##bqi			(Bowen Qi)
