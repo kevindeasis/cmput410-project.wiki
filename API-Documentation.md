@@ -1,6 +1,6 @@
 ###API (Subject to change, authentication and data mutation will be added after first project deadline)
 
-Json is not the default, but it will be the defaul after the first project deadline
+Json is not the default, but it will be the default after the first project deadline
 
 It uses a different JSON format, but will be restructured after the first project deadline
 
