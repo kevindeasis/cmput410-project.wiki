@@ -4,7 +4,7 @@
 * PIP - apt-get install pip
 * [Additional extensions](https://github.com/diego04/cmput410-project/wiki/Required-Extensions)
 
-### Installation/Execution:
+### Installation/Execution Locally:
 1. Extract application folder to local machine
 2. Navigate to cmput410-project/Distributed_Social_Networking
 3. Run "python manage.py runserver"
