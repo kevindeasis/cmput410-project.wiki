@@ -20,13 +20,8 @@ Below returns a specific friend connections in the database WEB: http://cs410.cs
 
 To be implemented: POST and PUT for all models
 
------
-
-NOTE: Currently subject to change pending implementation
-
 ------
-#Distributed Social Networking REST Web Service Interface
-------
+##Planned Distributed Social Networking REST Web Service Interface
 
 ### Get Posts Available to Author
 Send GET to http://service/author/posts
