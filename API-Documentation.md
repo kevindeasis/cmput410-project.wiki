@@ -13,13 +13,13 @@ Send GET to http://service/author/userid
 ### Get Posts from Specific Author
 Send GET to http://service/author/{AUTHOR_ID}/posts
 
-### Friend Requests
+### Send Friend Request
 Send POST to http://service/friendrequest
 
-### Friend Querying 
+### Query Friends of Author
 Send POST to http://service/friends/userid
 
-### Friend2friend querying 
+### Friend2friend Querying
 Send GET to http://service/friends/userid1/userid2
 
 ------
