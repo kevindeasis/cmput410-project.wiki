@@ -55,7 +55,7 @@ http://cs410.cs.ualberta.ca:41071/service/friends/
 http://cs410.cs.ualberta.ca:41071/service/friends/friendid
 
 
-##Design
+##UI Design
 https://github.com/diego04/cmput410-project/wiki/UI-Mockup
 
 ------
