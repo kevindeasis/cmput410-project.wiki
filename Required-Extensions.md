@@ -14,3 +14,7 @@ pip install factory_boy
 
 ###djangorestframework
 pip install djangorestframework
+
+
+###pillow
+pip install pillow
