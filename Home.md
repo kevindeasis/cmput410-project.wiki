@@ -4,6 +4,10 @@ python manage.py test
 
 [VM Testing](https://github.com/diego04/cmput410-project/blob/master/Documents/API%20testing%20VM)
 
+##System Design:
+
+[Database Design](https://github.com/diego04/cmput410-project/blob/master/Documents/Datebase%20Design.png)
+
 ## Modules Used:
 
 Bootstrap
