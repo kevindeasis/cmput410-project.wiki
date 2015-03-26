@@ -1,7 +1,7 @@
 ### Requirements:
 * Django - apt-get install django
 * Python 2.7.X - apt-get install python2.7
-* PIP - apt-get install pip
+* PIP - apt-get install python-pip
 * [Additional extensions](https://github.com/diego04/cmput410-project/wiki/Required-Extensions)
 
 ### Installation/Execution Locally:
