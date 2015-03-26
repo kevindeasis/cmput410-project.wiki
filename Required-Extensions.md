@@ -10,7 +10,7 @@ apt-get install python 2.7-dev
 apt-get install django
 
 ###pip
-apt-get install pip
+apt-get install python-pip
 
 ###django-extensions
 pip install django-extensions
