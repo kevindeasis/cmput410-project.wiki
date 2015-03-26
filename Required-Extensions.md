@@ -1,4 +1,16 @@
-Required extensions to run the application beyond Django and Python 2.7:
+All required software and extensions as well as their installation commands:
+
+###python2.7
+apt-get install python 2.7
+
+###python2.7-dev
+apt-get install python 2.7-dev
+
+###django
+apt-get install django
+
+###pip
+apt-get install pip
 
 ###django-extensions
 pip install django-extensions
@@ -14,7 +26,6 @@ pip install factory_boy
 
 ###djangorestframework
 pip install djangorestframework
-
 
 ###pillow
 pip install pillow
