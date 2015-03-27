@@ -29,3 +29,6 @@ pip install djangorestframework
 
 ###pillow
 pip install pillow
+
+###requests
+pip install requests
