@@ -8,23 +8,7 @@ python manage.py test
 
 [Database Design](https://github.com/diego04/cmput410-project/blob/master/Documents/Datebase%20Design.png)
 
-## Modules Used:
-
-Bootstrap
-
-PIL
-
-django-extensions
-
-django-nose
-
-nose
-
-coverage
-
-factory_boy
-
-djangorestframework
+## [Modules Used](https://github.com/nhubui/CMPUT404-project-socialdistribution.git)
 
 ##VM
 http://cs410.cs.ualberta.ca:41071
