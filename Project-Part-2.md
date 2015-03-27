@@ -1,6 +1,8 @@
-#Team 4: Part 2
+#Team 7: Part 2
 
 #[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
+
+##Connecting to: [Team 6](https://github.com/nhubui/CMPUT404-project-socialdistribution.git)
 
 #Members:
 
