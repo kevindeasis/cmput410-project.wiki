@@ -1,12 +1,8 @@
-------
 #Team 4: Part 2
-------
-------
+
 #[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
-------
-------
+
 #Members:
-------
 
 ##deasis		(Kevin De Asis)
 Contributions: Testing, Documentation, Models, User Interface, Modules, Planning, API, Views
