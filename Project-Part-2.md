@@ -2,6 +2,8 @@
 
 #[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
 
+#[Application URL](http://cs410.cs.ualberta.ca:41071) - note: need to be on University network
+
 ##Connecting to: [Team 6](https://github.com/nhubui/CMPUT404-project-socialdistribution.git)
 
 #Members:
