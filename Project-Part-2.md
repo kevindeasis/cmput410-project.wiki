@@ -31,7 +31,7 @@ Part 2 Contribution (Hours):
 ##gmeyer1 	(Glenn Meyer)
 Contributions: User administration, user authentication, database design, documentation, basic auth, group coordination
 
-Files Modified: admin.py, models.py, views.py, urls.py, wiki
+Files Modified: admin.py, models.py, views.py, urls.py, wiki, api.txt
 
 Part 2 Contribution (Hours): 30+
 
