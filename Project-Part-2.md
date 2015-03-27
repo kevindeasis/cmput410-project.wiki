@@ -11,7 +11,7 @@
 
 [Database Design](https://github.com/diego04/cmput410-project/blob/master/Documents/Datebase%20Design.png)
 
-##User Story Design:
+##User Story Design(include mockup):
 
 [Design](https://github.com/diego04/cmput410-project/wiki/Design)
 
