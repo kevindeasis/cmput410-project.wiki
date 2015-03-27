@@ -41,3 +41,5 @@ Based on the requirements we will implement on part 1 and 2. Our design will be 
 10#. When click on the posts load from their server, user could see this specific post, in this part, we load this specific post from their server.
 
 11#. When click the author who made the post, user could see the author's profile and the post he made that user can view.
+
+12#. When click "add friend" in user list view page, we will send a friend request to their server, if user there approved, then those two users become friends
