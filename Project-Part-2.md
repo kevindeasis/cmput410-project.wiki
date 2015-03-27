@@ -35,7 +35,7 @@ Part 2 Contribution (Hours): 10+
 ##dylan3		(Dylan Cassidy)
 Contributions: Testing, Our API, Connecting to Group 6 API
 
-Files Modified: tests.py, views.py, url s.py, api.txt
+Files Modified: tests.py, views.py, urls.py, api.txt
 
 Part 2 Contribution (Hours): 30+
 
