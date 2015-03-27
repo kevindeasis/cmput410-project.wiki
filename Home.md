@@ -1,3 +1,5 @@
+#[Project Part 2 Information](https://github.com/diego04/cmput410-project/wiki/Project-Part-2)
+
 ##Testing:
 
 python manage.py test
