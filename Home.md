@@ -95,9 +95,9 @@ Weekly Contribution (Hours): 30+
 ##bqi			(Bowen Qi)
 Contributions: User cases
 
-Files Modified: urls.py, views.py, profile.html
+Files Modified: urls.py, views.py, profile.html, home.html, model.py
 
-Weekly Contribution (Hours): 12
+Weekly Contribution (Hours): 15
 
 ------
 ##Admin Settings:
