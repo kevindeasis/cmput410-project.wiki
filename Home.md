@@ -69,11 +69,11 @@ Files Modified: files about post, friend and database as well as urls
 Weekly Contribution (Hours): 24
 
 ##dylan3		(Dylan Cassidy)
-Contributions: Testing
+Contributions: Testing, Our API, Group 6 API Connection
 
-Files Modified: tests.py
+Files Modified: tests.py, views.py, urls.py
 
-Weekly Contribution (Hours): 8
+Weekly Contribution (Hours):
 
 
 ##gmeyer1 	(Glenn Meyer)
