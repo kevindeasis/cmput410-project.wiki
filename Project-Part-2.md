@@ -6,6 +6,12 @@
 
 ##Connecting to: [Team 6](https://github.com/nhubui/CMPUT404-project-socialdistribution.git)
 
+
+##System Design:
+
+[Database Design](https://github.com/diego04/cmput410-project/blob/master/Documents/Datebase%20Design.png)
+
+
 #Members:
 
 ##deasis		(Kevin De Asis)
