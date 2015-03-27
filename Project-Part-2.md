@@ -1,4 +1,10 @@
 ------
+#Team 4: Part 2
+------
+------
+#[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
+------
+------
 #Members:
 ------
 
@@ -46,7 +52,3 @@ Contributions: User cases
 Files Modified: urls.py, views.py, profile.html
 
 Part 2 Contribution (Hours): 
-
-------
-#[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
-------
