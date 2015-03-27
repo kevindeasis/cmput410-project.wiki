@@ -27,6 +27,9 @@ Based on the requirements we will implement on part 1 and 2. Our design will be 
 7#. User are allowed go add friend and add follows, if user A send a friend request to B, after B confirm, they become friend.
 
 [Friend Add Page](https://github.com/diego04/cmput410-project/blob/master/Documents/addFriends.jpg)
+
+
+
 ==========Part 2===========
 8#. We send request with auth of the current user, we will get the posts posted on their server that can be viewed by the current user.
 
