@@ -1,5 +1,8 @@
 Based on the requirements we will implement on part 1 and 2. Our design will be the following
 
+==========Part 1===========
+
+
 1#. First page is the login page, allow user to login with exist accounts. Also allow user to register as a new author, if the user is not an author, he has no permission to create new post as well as profile. The application for register will be approved by the admin in admin page. Login with be restricted before approved. 
 
 [Login Page](https://github.com/diego04/cmput410-project/blob/master/Documents/login.jpg)
