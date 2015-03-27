@@ -41,7 +41,7 @@ Contributions Most of Post part, register, user may view post with different vis
 
 Files Modified: register,home,login,post,display.html models/views/urls.py
 
-Part 2 Constribution (Hours): 
+Part 2 Contribution (Hours): 
 
 
 ##bqi			(Bowen Qi)
