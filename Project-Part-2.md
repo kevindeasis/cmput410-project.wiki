@@ -28,9 +28,9 @@ Part 2 Contribution (Hours): 9999999
 ##xuefeng1	(Audrey Li)
 Contributions: Post, Friend, populate database
 
-Files Modified: files about post, friend and database as well as urls
+Files Modified: files about post, friend and database as well as urls, communicate with a group to discuss API
 
-Part 2 Contribution (Hours): 
+Part 2 Contribution (Hours): 10+
 
 ##dylan3		(Dylan Cassidy)
 Contributions: Testing
