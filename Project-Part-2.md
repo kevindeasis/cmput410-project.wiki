@@ -1,0 +1,52 @@
+------
+#Members:
+------
+
+##deasis		(Kevin De Asis)
+Contributions: Testing, Documentation, Models, User Interface, Modules, Planning, API, Views
+
+Files Modified: admin.py, forms.py, tests.py, urls.py, bootstrap, views.py, html files
+
+Part 2 Contribution (Hours): 9999999
+
+##xuefeng1	(Audrey Li)
+Contributions: Post, Friend, populate database
+
+Files Modified: files about post, friend and database as well as urls
+
+Part 2 Contribution (Hours): 
+
+##dylan3		(Dylan Cassidy)
+Contributions: Testing
+
+Files Modified: tests.py
+
+Part 2 Contribution (Hours): 
+
+
+##gmeyer1 	(Glenn Meyer)
+Contributions: User administration, user authentication, database design, documentation, basic auth, group coordination
+
+Files Modified: admin.py, models.py, views.py, urls.py, wiki
+
+Part 2 Contribution (Hours): 30+
+
+
+##cye2 		(Chongyang Ye)
+Contributions Most of Post part, register, user may view post with different visibility
+
+Files Modified: register,home,login,post,display.html models/views/urls.py
+
+Part 2 Constribution (Hours): 
+
+
+##bqi			(Bowen Qi)
+Contributions: User cases
+
+Files Modified: urls.py, views.py, profile.html
+
+Part 2 Contribution (Hours): 
+
+------
+#[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
+------
