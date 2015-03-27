@@ -39,11 +39,11 @@ Part 2 Contribution (Hours): 30+
 
 
 ##cye2 		(Chongyang Ye)
-Contributions Most of Post part, register, user may view post with different visibility
+Contributions Most of Post part, register, user may view post with different visibility, load posts and author profile with other group
 
 Files Modified: register,home,login,post,display.html models/views/urls.py
 
-Part 2 Contribution (Hours): 
+Part 2 Contribution (Hours): 40+
 
 
 ##bqi			(Bowen Qi)
@@ -51,4 +51,4 @@ Contributions: User cases
 
 Files Modified: urls.py, views.py, profile.html
 
-Part 2 Contribution (Hours): 
+Part 2 Contribution (Hours): 30+
