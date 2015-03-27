@@ -31,6 +31,9 @@ Based on the requirements we will implement on part 1 and 2. Our design will be 
 
 
 ==========Part 2===========
+
+
+
 8#. We send request with auth of the current user, we will get the posts posted on their server that can be viewed by the current user.
 
 9#. We send request with auth of the current user, get the list of the users on both their and our servers allow the current user to follow or add friend(send friend request)
