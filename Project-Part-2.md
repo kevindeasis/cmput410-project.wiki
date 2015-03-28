@@ -23,7 +23,7 @@ Contributions: Testing, Documentation, Models, User Interface, Modules, Planning
 
 Files Modified: admin.py, forms.py, tests.py, urls.py, bootstrap, views.py, html files
 
-Part 2 Contribution (Hours): 9999999
+Part 2 Contribution (Hours): 9999999 (estimated by Glenn)
 
 ##xuefeng1	(Audrey Li)
 Contributions: Post, Friend, populate database
@@ -45,7 +45,7 @@ Contributions: User administration, user authentication, database design, docume
 
 Files Modified: admin.py, models.py, views.py, urls.py, wiki, api.txt
 
-Part 2 Contribution (Hours): 30+
+Part 2 Contribution (Hours): 35+
 
 
 ##cye2 		(Chongyang Ye)
