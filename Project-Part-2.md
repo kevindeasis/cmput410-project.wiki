@@ -43,6 +43,7 @@ Part 2 Contribution (Hours): 30+
 
 
 ##gmeyer1 	(Glenn Meyer)
+Note: some commits were made with an incorrect email in git - some will appear properly as gmeyer1 and some as Glenn Meyer
 Contributions: User administration, user authentication, database design, documentation, basic auth, group coordination
 
 Files Modified: admin.py, models.py, views.py, urls.py, wiki, api.txt
