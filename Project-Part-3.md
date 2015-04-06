@@ -1,4 +1,4 @@
-#Team 7: Part 2
+#Team 7: Part 3
 
 ##[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
 
