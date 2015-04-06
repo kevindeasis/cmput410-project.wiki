@@ -1,3 +1,4 @@
+#[Project Part 3 Information](https://github.com/diego04/cmput410-project/wiki/Project-Part-3)
 #[Project Part 2 Information](https://github.com/diego04/cmput410-project/wiki/Project-Part-2)
 
 ##Testing:
