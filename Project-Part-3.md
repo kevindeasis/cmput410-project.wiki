@@ -11,13 +11,9 @@
 Connecting to: [Team 6](https://github.com/nhubui/CMPUT404-project-socialdistribution.git) [Team3](https://github.com/TeamUACS1/410Project)
 
 
-System Design:
+System Design: [Database Design](https://github.com/diego04/cmput410-project/blob/master/Documents/Datebase%20Design.png)
 
-[Database Design](https://github.com/diego04/cmput410-project/blob/master/Documents/Datebase%20Design.png)
-
-User Story Design(include mockup):
-
-[Design](https://github.com/diego04/cmput410-project/wiki/Design)
+User Story Design(include mockup): [Design](https://github.com/diego04/cmput410-project/wiki/Design)
 
 
 #Members:
