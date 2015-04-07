@@ -30,6 +30,8 @@ Files Modified: admin.py, forms.py, tests.py, urls.py, bootstrap, views.py, html
 Part 3 Contribution (Hours):
 
 ##xuefeng1	(Audrey Li)
+Note: some commits were made with an incorrect email in git - only a few show up under the proper git user so analytics are incorrect
+
 Contributions: Post, Friend, populate database
 
 Files Modified: files about post, friend and database as well as urls
