@@ -2,7 +2,7 @@
 
 ##[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
 
-##[Application URL](http://cs410.cs.ualberta.ca:41071) - note: need to be on University network
+##[Application URL](http://cs410.cs.ualberta.ca:41074)
 
 ##[API Implementation](https://github.com/diego04/cmput410-project/blob/master/Distributed_Social_Networking/RestApi/Api.py)
 
