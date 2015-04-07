@@ -1,3 +1,5 @@
+Temporary note: We will not be updating our VM until after 10:00AM Tuesday, April 7. This is to avoid causing any issues for Team 3 if we were to update during their presentation.
+
 #Team 7: Part 3
 
 [Project Video](http://youtu.be/Frklf00HB-U)
