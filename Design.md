@@ -46,3 +46,17 @@ Based on the requirements we will implement on part 1 and 2. Our design will be 
 11#. When click the author who made the post, user could see the author's profile and the post he made that user can view.
 
 12#. When click "add friend" in user list view page, we will send a friend request to their server, if user there approved, then those two users become friends
+
+
+
+==========Part 3===========
+
+
+
+13#. After we comment the posts, we will save it locally as well as send this as the put request back to the other groups server, let them know we got new comments.
+
+14#. After we confirm the friend request get from other group, the relation will be saved locally and inform them to load again and update this to their database.
+
+15#. In admin page, input the information about the server host of the other groups(group6 and group3) into Node, after that we could successfully connect to them by using those information
+
+16#. In admin page, if we click off the status on Node, the connection with that group will be disabled, we will stop sharing posts and users with them
