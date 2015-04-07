@@ -1,5 +1,7 @@
 #Team 7: Part 3
 
+[Project Video}(http://youtu.be/Frklf00HB-U)
+
 [API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
 
 [Application URL](http://cs410.cs.ualberta.ca:41074) 
