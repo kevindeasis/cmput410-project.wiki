@@ -1,19 +1,19 @@
 #Team 7: Part 3
 
-##[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
+[API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
 
-##[Application URL](http://cs410.cs.ualberta.ca:41074) 
+[Application URL](http://cs410.cs.ualberta.ca:41074) 
 
-##[API Implementation](https://github.com/diego04/cmput410-project/blob/master/Distributed_Social_Networking/RestApi/Api.py)
+[API Implementation](https://github.com/diego04/cmput410-project/blob/master/Distributed_Social_Networking/RestApi/Api.py)
 
-##Connecting to: [Team 6](https://github.com/nhubui/CMPUT404-project-socialdistribution.git)
+Connecting to: [Team 6](https://github.com/nhubui/CMPUT404-project-socialdistribution.git)
 
 
-##System Design:
+System Design:
 
 [Database Design](https://github.com/diego04/cmput410-project/blob/master/Documents/Datebase%20Design.png)
 
-##User Story Design(include mockup):
+User Story Design(include mockup):
 
 [Design](https://github.com/diego04/cmput410-project/wiki/Design)
 
