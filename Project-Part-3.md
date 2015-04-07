@@ -6,7 +6,7 @@
 
 [API Implementation](https://github.com/diego04/cmput410-project/blob/master/Distributed_Social_Networking/RestApi/Api.py)
 
-Connecting to: [Team 6](https://github.com/nhubui/CMPUT404-project-socialdistribution.git)
+Connecting to: [Team 6](https://github.com/nhubui/CMPUT404-project-socialdistribution.git) [Team3](https://github.com/TeamUACS1/410Project)
 
 
 System Design:
