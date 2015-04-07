@@ -35,7 +35,7 @@ Files Modified: files about post, friend and database as well as urls
 Part 3 Contribution (Hours):
 
 ##dylan3		(Dylan Cassidy)
-Contributions: Testing, Our API, Connecting to Group 6 API, Documentation
+Contributions: Testing, Our API, Connecting to other groups API, Documentation
 
 Files Modified: RestApi/tests.py, SocialNetworkModels/tests.py, RestApi/Api.py, SocialNetworkModels/views.py, urls.py, api.txt
 
