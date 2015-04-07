@@ -10,6 +10,8 @@
 
 [Addressing Feedback](https://github.com/diego04/cmput410-project/wiki/Addressing-Feedback)
 
+[VM Testing](https://github.com/diego04/cmput410-project/blob/master/Documents/API%20testing%20VM)
+
 Connecting to: [Team 6](https://github.com/nhubui/CMPUT404-project-socialdistribution.git) [Team3](https://github.com/TeamUACS1/410Project)
 
 
