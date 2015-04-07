@@ -27,31 +27,31 @@ Contributions: Testing, Documentation, Models, User Interface, Modules, Planning
 
 Files Modified: admin.py, forms.py, tests.py, urls.py, bootstrap, views.py, html files
 
-Part 2 Contribution (Hours): 9999999 (estimated by Glenn)
+Part 3 Contribution (Hours):
 
 ##xuefeng1	(Audrey Li)
 Contributions: Post, Friend, populate database
 
-Files Modified: files about post, friend and database as well as urls, communicate with a group to discuss API
+Files Modified: files about post, friend and database as well as urls
 
-Part 2 Contribution (Hours): 10+
+Part 3 Contribution (Hours):
 
 ##dylan3		(Dylan Cassidy)
 Contributions: Testing, Our API, Connecting to Group 6 API
 
 Files Modified: tests.py, views.py, urls.py, api.txt
 
-Part 2 Contribution (Hours): 30+
+Part 3 Contribution (Hours):
 
 
 ##gmeyer1 	(Glenn Meyer)
 Note: some commits were made with an incorrect email in git - some will appear properly as gmeyer1 and some as Glenn Meyer
 
-Contributions: User administration, user authentication, database design, documentation, basic auth, group coordination
+Contributions: User administration, user authentication, database design, documentation, basic auth, group coordination, api, group connections
 
-Files Modified: admin.py, models.py, views.py, urls.py, wiki, api.txt
+Files Modified: admin.py, models.py, views.py, urls.py, wiki, api.txt, Api.py
 
-Part 2 Contribution (Hours): 35+
+Part 3 Contribution (Hours): 40+
 
 
 ##cye2 		(Chongyang Ye)
@@ -59,7 +59,7 @@ Contributions Most of Post part, register, user may view post with different vis
 
 Files Modified: register,home,login,post,display.html models/views/urls.py
 
-Part 2 Contribution (Hours): 40+
+Part 3 Contribution (Hours):
 
 
 ##bqi			(Bowen Qi)
@@ -67,4 +67,4 @@ Contributions: User cases
 
 Files Modified: urls.py, views.py, profile.html
 
-Part 2 Contribution (Hours): 30+
+Part 3 Contribution (Hours):
