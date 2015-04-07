@@ -1,0 +1,1 @@
+We are using ajax for RSS inside profile.html to find the profile of authors who have given their github username
