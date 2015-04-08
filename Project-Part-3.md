@@ -2,7 +2,7 @@ Temporary note: We will not be updating our VM until after 10:00AM Tuesday, Apri
 
 #Team 7: Part 3
 
-[Project Video](http://youtu.be/Frklf00HB-U)
+[Project Video](https://youtu.be/RwM2UGZm4jk)
 
 [API Documentation](https://github.com/diego04/cmput410-project/blob/master/Documents/API.txt)
 
