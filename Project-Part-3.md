@@ -57,7 +57,7 @@ Contributions: User administration, user authentication, database design, docume
 
 Files Modified: admin.py, models.py, views.py, urls.py, wiki, api.txt, Api.py, html files
 
-Part 3 Contribution (Hours): 50+
+Part 3 Contribution (Hours): 45+
 
 
 ##cye2 		(Chongyang Ye)
@@ -73,4 +73,4 @@ Contributions: User cases
 
 Files Modified: urls.py, views.py, profile.html
 
-Part 3 Contribution (Hours):
+Part 3 Contribution (Hours): 0
