@@ -1,5 +1,3 @@
-Temporary note: We will not be updating our VM until after 10:00AM Tuesday, April 7. This is to avoid causing any issues for Team 3 if we were to update during their presentation.
-
 #Team 7: Part 3
 
 [Project Video](https://youtu.be/RwM2UGZm4jk)
@@ -57,7 +55,7 @@ Contributions: User administration, user authentication, database design, docume
 
 Files Modified: admin.py, models.py, views.py, urls.py, wiki, api.txt, Api.py, html files
 
-Part 3 Contribution (Hours): 45+
+Part 3 Contribution (Hours): 50+
 
 
 ##cye2 		(Chongyang Ye)
