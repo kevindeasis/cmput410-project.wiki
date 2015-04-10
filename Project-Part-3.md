@@ -59,11 +59,11 @@ Part 3 Contribution (Hours): 50+
 
 
 ##cye2 		(Chongyang Ye)
-Contributions Most of Post part, register, user may view post with different visibility, load posts and author profile with other group
+Contributions Most of Post part, register, user may view post with different visibility, load posts and author profile with other group, node connection with group 6, fix comments bug with other group, VM update
 
 Files Modified: register,home,login,post,display.html models/views/urls.py
 
-Part 3 Contribution (Hours):
+Part 3 Contribution (Hours): 35+
 
 
 ##bqi			(Bowen Qi)
